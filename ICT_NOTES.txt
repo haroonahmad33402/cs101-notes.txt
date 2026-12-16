@@ -2,9 +2,12 @@ ICT_NOTES.txt
 
 1. Cloud Computing
 Cloud computing is an internet-based computing model that provides on-demand access to shared servers, data storage, and software applications from any location without requiring users to rely solely on physical storage on their own devices.
+Example: Saving university assignments and lecture handouts on Google Drive so they can be accessed from both a laptop and a smartphone.
 
 2. Operating System
 An operating system is essential system software that acts as a bridge between computer hardware and the user by managing memory, processor tasks, and peripheral devices while providing a stable environment for application programs to run.
+Example: Using Windows on a laptop to run Notepad, a web browser, and coding tools at the same time.
 
 3. Computer Network
 A computer network is an interconnected system of two or more computing devices linked through wired cables or wireless signals to share digital files, hardware resources like printers, and high-speed internet connectivity efficiently.
+Example: Connecting multiple lab computers and a printer to the same Wi-Fi router to share files and internet.
