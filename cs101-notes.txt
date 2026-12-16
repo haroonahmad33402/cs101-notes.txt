@@ -1,0 +1,10 @@
+CSC101 - Applications of ICT (Class Notes)
+
+1. Cloud Computing
+Cloud computing is an internet-based computing model that provides on-demand access to shared servers, data storage, and software applications from any location without requiring users to rely solely on physical storage on their own devices.
+
+2. Operating System
+An operating system is essential system software that acts as a bridge between computer hardware and the user by managing memory, processor tasks, and peripheral devices while providing a stable environment for application programs to run.
+
+3. Computer Network
+A computer network is an interconnected system of two or more computing devices linked through wired cables or wireless signals to share digital files, hardware resources like printers, and high-speed internet connectivity efficiently.
