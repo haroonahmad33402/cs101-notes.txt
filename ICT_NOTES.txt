@@ -1,5 +1,5 @@
 ICT_NOTES.txt
-
+/
 1. Cloud Computing
 Cloud computing is an internet-based computing model that provides on-demand access to shared servers, data storage, and software applications from any location without requiring users to rely solely on physical storage on their own devices.
 Example: Saving university assignments and lecture handouts on Google Drive so they can be accessed from both a laptop and a smartphone.
